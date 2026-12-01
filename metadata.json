@@ -1,0 +1,6 @@
+{
+  "name": "VANGUARD EO",
+  "description": "Agentic AI-Powered Disaster Assessment and Emergency Response System using satellite/UAV imagery, georeferencing, multi-agent orchestration, and intelligent resource planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
